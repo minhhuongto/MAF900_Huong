@@ -1,0 +1,107 @@
+# ============================================================
+# MAF900 Starter Project .gitignore
+# ============================================================
+# This file tells Git which files/folders should NOT be uploaded
+# to GitHub.
+#
+# General rule:
+# Commit code, documentation, and small non-sensitive example files.
+# Do not commit raw proprietary data, passwords, API keys, tokens,
+# large outputs, or temporary files.
+# ============================================================
+
+
+# ------------------------------------------------------------
+# R and RStudio temporary files
+# ------------------------------------------------------------
+
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+
+# ------------------------------------------------------------
+# renv local package library
+# ------------------------------------------------------------
+# The renv.lock file SHOULD be committed.
+# The local package library should NOT be committed because it can
+# be recreated using:
+#
+# renv::restore()
+
+renv/library/
+renv/staging/
+
+
+# ------------------------------------------------------------
+# Raw and processed data
+# ------------------------------------------------------------
+# In many research projects, raw and processed data should not be
+# uploaded to GitHub, especially if the data are proprietary,
+# confidential, licensed, or too large.
+#
+# The gitkeep.txt files are kept so that the folder structure
+# remains visible in GitHub.
+
+data/raw/*
+!data/raw/gitkeep.txt
+
+data/processed/*
+!data/processed/gitkeep.txt
+
+
+# ------------------------------------------------------------
+# Generated outputs
+# ------------------------------------------------------------
+# Tables and figures can usually be regenerated from code.
+# Therefore, the starter project ignores generated output files.
+#
+# If the final assignment requires students to submit selected
+# tables/figures through GitHub, they can modify this section later.
+
+output/tables/*
+!output/tables/gitkeep.txt
+
+output/figures/*
+!output/figures/gitkeep.txt
+
+
+# ------------------------------------------------------------
+# Authentication, passwords, API keys, and tokens
+# ------------------------------------------------------------
+# Add files here when your project uses WRDS credentials, APIs,
+# web services, or packages such as httr/httr2 that require
+# authentication.
+#
+# Examples:
+# config.csv
+# .env
+# secrets.R
+# token.rds
+# .httr-oauth
+# *_token.rds
+# *_credentials.json
+
+
+
+# ------------------------------------------------------------
+# Large or compressed files
+# ------------------------------------------------------------
+# Add file types here if your project downloads large datasets.
+# Be careful: sometimes small CSV/XLSX files may be appropriate
+# to commit if they are public and required for reproducibility.
+
+*.zip
+*.7z
+*.tar
+*.gz
+
+
+# ------------------------------------------------------------
+# Operating system files
+# ------------------------------------------------------------
+#
+# Examples:
+# .DS_Store
+# Thumbs.db
